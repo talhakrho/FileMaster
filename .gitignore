@@ -1,0 +1,7 @@
+.venv/
+build/
+dist/
+screenshots/
+.freebuff/
+__pycache__/
+*.pyc
