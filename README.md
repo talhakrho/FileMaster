@@ -2,6 +2,8 @@
 
 Python ve PySide6 ile yazılmış masaüstü dosya yöneticisi.
 
+**Proje sayfası ve canlı deneme:** [talhakrho.com.tr/projeler/filemaster](https://talhakrho.com.tr/projeler/filemaster/)
+
 ## Ne yapar?
 
 - **Dashboard:** Disk kullanımını özetler.
